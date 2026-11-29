@@ -1,18 +1,18 @@
 {
-    "id": 57436521,
-    "name": "SampleLevel1",
-    "author": "LevelUploader",
-    "creators": ["Creator1", "Creator2", "Creator3"],
-    "verifier": "Verifier",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
-    "percentToQualify": 56,
-    "password": "Not Copyable",
+    "id": 153191845,
+    "name": "Sakupen Verity",
+    "author": "ApricotGMD",
+    "creators": ["ApricotGMD"],
+    "verifier": "ApricotGMD",
+    "verification": "https://youtu.be/_1nBVaerqMQ?si=a_NGmmH7xwiLFLkx",
+    "percentToQualify": 50,
+    "password": "No pass",
     "records": [
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 360
+            "user": "",
+            "link": "",
+            "percent": ,
+            "hz": 
         }
     ]
 }
